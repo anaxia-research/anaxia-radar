@@ -12,21 +12,21 @@ It runs on Python 3.10 or later with **no runtime dependencies**. The checked-in
 
 <!-- ANAXIA:RADAR:START -->
 
-**Public metadata capture · 2026\-12\-02T14:37:42\+00:00**
+**Public metadata capture · 2026\-12\-03T17:28:56\+00:00**
 
 | Repositories | Papers | Community questions | Blog posts | Review candidates | Sources refreshed |
 | ---: | ---: | ---: | ---: | ---: | ---: |
-| 526 | 114 | 80 | 16 | 12 | 8 |
+| 527 | 112 | 80 | 16 | 12 | 10 |
 
 Configured, bounded sources; candidate language and community answer flags do not establish that a conjecture is open or solved.
 
-Coverage: 2 source(s) stale/unavailable; 9 source(s) reached a limit or reported incomplete results.
+Coverage: 0 source(s) stale/unavailable; 9 source(s) reached a limit or reported incomplete results.
 
 **Latest review candidates**
 
-- [A proof of Minh's conjecture](https://arxiv.org/abs/2611.41902v1) — reported open candidate; review required.
-- [An Optimal Interior $C^\{2,β\}$ Estimate for the Complex Monge\-Ampère Equation](https://arxiv.org/abs/2611.41865v1) — reported open candidate; review required.
-- [Auslander\-Reiten translation and the representation dimension of tame algebras](https://arxiv.org/abs/2611.41684v1) — reported open candidate; review required.
+- [Minkowski inequality for mean\-convex spheres](https://arxiv.org/abs/2612.04335v1) — reported open candidate; review required.
+- [Lower bounds for inner product and Kronecker powers: composite moduli, threshold gates, and linear circuits of every depth](https://arxiv.org/abs/2612.00720v2) — reported open candidate; review required.
+- [Polynomial bounds for quasiplanar graphs](https://arxiv.org/abs/2611.21416v3) — reported open candidate; review required.
 
 [Full research radar](docs/RESEARCH-RADAR.md) · [Machine-readable snapshot](data/research-radar.json)
 
