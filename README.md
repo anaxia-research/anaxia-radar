@@ -12,21 +12,21 @@ It runs on Python 3.10 or later with **no runtime dependencies**. The checked-in
 
 <!-- ANAXIA:RADAR:START -->
 
-**Public metadata capture · 2026\-12\-07T23:14:53\+00:00**
+**Public metadata capture · 2026\-12\-08T08:33:05\+00:00**
 
 | Repositories | Papers | Community questions | Blog posts | Review candidates | Sources refreshed |
 | ---: | ---: | ---: | ---: | ---: | ---: |
-| 530 | 113 | 80 | 16 | 11 | 10 |
+| 534 | 109 | 80 | 16 | 15 | 9 |
 
 Configured, bounded sources; candidate language and community answer flags do not establish that a conjecture is open or solved.
 
-Coverage: 0 source(s) stale/unavailable; 9 source(s) reached a limit or reported incomplete results.
+Coverage: 1 source(s) stale/unavailable; 9 source(s) reached a limit or reported incomplete results.
 
 **Latest review candidates**
 
-- [Producing supersingular curves of genus five](https://arxiv.org/abs/2410.20262v3) — reported open candidate; review required.
-- [Sparse arc\-disjoint spanning strong subdigraphs in dense digraphs](https://arxiv.org/abs/2612.07611v1) — reported open candidate; review required.
-- [Unit arcs with prescribed chord: a one\-parameter refinement of Moser's worm problem](https://arxiv.org/abs/2612.07404v1) — reported open candidate; review required.
+- [Operator\-Graph Theory of Bayesian Networks: Applications to Binary Black Hole Population Inference and Model Classification](https://arxiv.org/abs/2612.11708v1) — reported open candidate; review required.
+- [Lexicographic amplification for directed hypergraphs](https://arxiv.org/abs/2612.06264v2) — reported open candidate; review required.
+- [$q,t$\-characters via shuffle algebras](https://arxiv.org/abs/2612.11690v1) — reported open candidate; review required.
 
 [Full research radar](docs/RESEARCH-RADAR.md) · [Machine-readable snapshot](data/research-radar.json)
 
