@@ -12,11 +12,11 @@ It runs on Python 3.10 or later with **no runtime dependencies**. The checked-in
 
 <!-- ANAXIA:RADAR:START -->
 
-**Public metadata capture · 2026\-12\-08T20:50:38\+00:00**
+**Public metadata capture · 2026\-12\-09T06:06:24\+00:00**
 
 | Repositories | Papers | Community questions | Blog posts | Review candidates | Sources refreshed |
 | ---: | ---: | ---: | ---: | ---: | ---: |
-| 537 | 109 | 80 | 16 | 15 | 10 |
+| 532 | 109 | 80 | 16 | 10 | 10 |
 
 Configured, bounded sources; candidate language and community answer flags do not establish that a conjecture is open or solved.
 
@@ -24,9 +24,9 @@ Coverage: 0 source(s) stale/unavailable; 9 source(s) reached a limit or reported
 
 **Latest review candidates**
 
-- [Operator\-Graph Theory of Bayesian Networks: Applications to Binary Black Hole Population Inference and Model Classification](https://arxiv.org/abs/2612.11708v1) — reported open candidate; review required.
-- [Lexicographic amplification for directed hypergraphs](https://arxiv.org/abs/2612.06264v2) — reported open candidate; review required.
-- [$q,t$\-characters via shuffle algebras](https://arxiv.org/abs/2612.11690v1) — reported open candidate; review required.
+- [Linear Stability in the Finite\-Dimensional $P\_λ$ Problem near $λ=1$](https://arxiv.org/abs/2612.13590v1) — reported open candidate; review required.
+- [Mixing Time of a Random Transpositions Chain on Dyck Paths](https://arxiv.org/abs/2612.13484v1) — reported open candidate; review required.
+- [Local and 2\-Local Rigidity on C\*\-Algebras](https://arxiv.org/abs/2612.09527v2) — reported open candidate; review required.
 
 [Full research radar](docs/RESEARCH-RADAR.md) · [Machine-readable snapshot](data/research-radar.json)
 
