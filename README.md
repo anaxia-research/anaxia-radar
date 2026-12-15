@@ -12,11 +12,11 @@ It runs on Python 3.10 or later with **no runtime dependencies**. The checked-in
 
 <!-- ANAXIA:RADAR:START -->
 
-**Public metadata capture · 2026\-12\-14T09:08:39\+00:00**
+**Public metadata capture · 2026\-12\-15T07:00:23\+00:00**
 
 | Repositories | Papers | Community questions | Blog posts | Review candidates | Sources refreshed |
 | ---: | ---: | ---: | ---: | ---: | ---: |
-| 535 | 107 | 80 | 16 | 15 | 10 |
+| 539 | 107 | 80 | 16 | 7 | 10 |
 
 Configured, bounded sources; candidate language and community answer flags do not establish that a conjecture is open or solved.
 
@@ -24,9 +24,9 @@ Coverage: 0 source(s) stale/unavailable; 9 source(s) reached a limit or reported
 
 **Latest review candidates**
 
-- [Proving the Komlós conjecture slowly](https://arxiv.org/abs/2611.03427v2) — reported open candidate; review required.
-- [From ABC to Effective Roth and Ridout Constants for Cubic Roots](https://arxiv.org/abs/2601.11376v3) — reported open candidate; review required.
-- [Record partitions determine rooted forests: a Hopf\-algebraic approach](https://arxiv.org/abs/2612.18870v1) — reported open candidate; review required.
+- [Weighted Tait graph models for the Alexander, the Jones, and the cluster $F$\-polynomial](https://arxiv.org/abs/2612.22112v1) — reported open candidate; review required.
+- [Interpolation determinants and the Lebesgue\-\-Nagell equation $a^2\-D=b^p$](https://arxiv.org/abs/2609.23899v2) — reported open candidate; review required.
+- [Almost additive complements and cancellation between divisor sums of adjacent dimensions](https://arxiv.org/abs/2612.11137v2) — reported open candidate; review required.
 
 [Full research radar](docs/RESEARCH-RADAR.md) · [Machine-readable snapshot](data/research-radar.json)
 
