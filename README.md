@@ -12,11 +12,11 @@ It runs on Python 3.10 or later with **no runtime dependencies**. The checked-in
 
 <!-- ANAXIA:RADAR:START -->
 
-**Public metadata capture · 2026\-12\-15T07:00:23\+00:00**
+**Public metadata capture · 2026\-12\-16T03:09:03\+00:00**
 
 | Repositories | Papers | Community questions | Blog posts | Review candidates | Sources refreshed |
 | ---: | ---: | ---: | ---: | ---: | ---: |
-| 539 | 107 | 80 | 16 | 7 | 10 |
+| 540 | 106 | 80 | 16 | 18 | 10 |
 
 Configured, bounded sources; candidate language and community answer flags do not establish that a conjecture is open or solved.
 
@@ -24,9 +24,9 @@ Coverage: 0 source(s) stale/unavailable; 9 source(s) reached a limit or reported
 
 **Latest review candidates**
 
-- [Weighted Tait graph models for the Alexander, the Jones, and the cluster $F$\-polynomial](https://arxiv.org/abs/2612.22112v1) — reported open candidate; review required.
-- [Interpolation determinants and the Lebesgue\-\-Nagell equation $a^2\-D=b^p$](https://arxiv.org/abs/2609.23899v2) — reported open candidate; review required.
-- [Almost additive complements and cancellation between divisor sums of adjacent dimensions](https://arxiv.org/abs/2612.11137v2) — reported open candidate; review required.
+- [Finiteness theorem for the irreducible real V\-systems](https://arxiv.org/abs/2612.24131v1) — reported open candidate; review required.
+- [Eventual Samplewise Monotonicity of Optimal Ridge Regression](https://arxiv.org/abs/2612.24121v1) — reported open candidate; review required.
+- [Propelinear Subgroup Codes: A Generalization of Constant\-Dimension Subspace Codes](https://arxiv.org/abs/2612.24104v1) — reported open candidate; review required.
 
 [Full research radar](docs/RESEARCH-RADAR.md) · [Machine-readable snapshot](data/research-radar.json)
 
