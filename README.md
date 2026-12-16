@@ -12,11 +12,11 @@ It runs on Python 3.10 or later with **no runtime dependencies**. The checked-in
 
 <!-- ANAXIA:RADAR:START -->
 
-**Public metadata capture · 2026\-12\-16T03:09:03\+00:00**
+**Public metadata capture · 2026\-12\-16T14:49:35\+00:00**
 
 | Repositories | Papers | Community questions | Blog posts | Review candidates | Sources refreshed |
 | ---: | ---: | ---: | ---: | ---: | ---: |
-| 540 | 106 | 80 | 16 | 18 | 10 |
+| 542 | 104 | 80 | 16 | 12 | 10 |
 
 Configured, bounded sources; candidate language and community answer flags do not establish that a conjecture is open or solved.
 
@@ -24,9 +24,9 @@ Coverage: 0 source(s) stale/unavailable; 9 source(s) reached a limit or reported
 
 **Latest review candidates**
 
-- [Finiteness theorem for the irreducible real V\-systems](https://arxiv.org/abs/2612.24131v1) — reported open candidate; review required.
-- [Eventual Samplewise Monotonicity of Optimal Ridge Regression](https://arxiv.org/abs/2612.24121v1) — reported open candidate; review required.
-- [Propelinear Subgroup Codes: A Generalization of Constant\-Dimension Subspace Codes](https://arxiv.org/abs/2612.24104v1) — reported open candidate; review required.
+- [Connes\-Stormer Bernoulli shifts of same entropy are isomorphic](https://arxiv.org/abs/2612.17299v2) — reported open candidate; review required.
+- [Number of Distinct Trees Displayed by a Tree\-Child Network](https://arxiv.org/abs/2612.25105v1) — reported open candidate; review required.
+- [Spectral instability of finite\-depth Stokes waves of arbitrary amplitude](https://arxiv.org/abs/2612.24996v1) — reported open candidate; review required.
 
 [Full research radar](docs/RESEARCH-RADAR.md) · [Machine-readable snapshot](data/research-radar.json)
 
