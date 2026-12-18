@@ -12,11 +12,11 @@ It runs on Python 3.10 or later with **no runtime dependencies**. The checked-in
 
 <!-- ANAXIA:RADAR:START -->
 
-**Public metadata capture · 2026\-12\-18T00:58:13\+00:00**
+**Public metadata capture · 2026\-12\-18T07:09:40\+00:00**
 
 | Repositories | Papers | Community questions | Blog posts | Review candidates | Sources refreshed |
 | ---: | ---: | ---: | ---: | ---: | ---: |
-| 538 | 107 | 80 | 16 | 7 | 10 |
+| 539 | 103 | 80 | 16 | 5 | 10 |
 
 Configured, bounded sources; candidate language and community answer flags do not establish that a conjecture is open or solved.
 
@@ -24,9 +24,9 @@ Coverage: 0 source(s) stale/unavailable; 9 source(s) reached a limit or reported
 
 **Latest review candidates**
 
-- [Fourier matrices of square\-free order may have singular principal submatrices](https://arxiv.org/abs/2612.27187v1) — reported open candidate; review required.
-- [Clique Aggregation in Hereditary Graph Classes](https://arxiv.org/abs/2612.27179v1) — reported open candidate; review required.
-- [Almost flat manifolds bound](https://arxiv.org/abs/2612.27066v1) — reported open candidate; review required.
+- [Distinct sums and arithmetic means of powers](https://arxiv.org/abs/2612.29376v1) — reported open candidate; review required.
+- [The Vassiliev\-\-Karasev lower bound for the Schwarz genus of configuration spaces is sharp](https://arxiv.org/abs/2612.29248v1) — reported open candidate; review required.
+- [Unit arcs with prescribed chord: a one\-parameter refinement of Moser's worm problem](https://arxiv.org/abs/2612.07404v2) — reported open candidate; review required.
 
 [Full research radar](docs/RESEARCH-RADAR.md) · [Machine-readable snapshot](data/research-radar.json)
 
