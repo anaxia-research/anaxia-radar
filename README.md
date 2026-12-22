@@ -12,11 +12,11 @@ It runs on Python 3.10 or later with **no runtime dependencies**. The checked-in
 
 <!-- ANAXIA:RADAR:START -->
 
-**Public metadata capture · 2026\-12\-22T02:22:49\+00:00**
+**Public metadata capture · 2026\-12\-22T09:30:15\+00:00**
 
 | Repositories | Papers | Community questions | Blog posts | Review candidates | Sources refreshed |
 | ---: | ---: | ---: | ---: | ---: | ---: |
-| 546 | 111 | 80 | 16 | 11 | 10 |
+| 547 | 106 | 80 | 16 | 7 | 10 |
 
 Configured, bounded sources; candidate language and community answer flags do not establish that a conjecture is open or solved.
 
@@ -24,9 +24,9 @@ Coverage: 0 source(s) stale/unavailable; 9 source(s) reached a limit or reported
 
 **Latest review candidates**
 
-- [State\-Dependent Inverse Problems in PDE\-Constrained Optimization: A Survey of Computational Methods and Applications](https://arxiv.org/abs/2601.10920v2) — reported open candidate; review required.
-- [New integer sequence OEIS A392714 counts Wronskians, II. Computing within the permutation group algebra](https://arxiv.org/abs/2611.39941v2) — reported open candidate; review required.
-- [Copositive Matrices with Ordered Off\-Diagonal Entries](https://arxiv.org/abs/2605.15970v2) — reported open candidate; review required.
+- [A spinorial proof of rigidity for free boundary minimal annuli](https://arxiv.org/abs/2612.35483v1) — reported open candidate; review required.
+- [Rigidity and Infinitesimal Rigidity of Spherical Codes](https://arxiv.org/abs/2612.21204v2) — reported open candidate; review required.
+- [Optimal LLM Scheduling: What Is Impossible vs. What Is Achievable](https://arxiv.org/abs/2612.35423v1) — reported open candidate; review required.
 
 [Full research radar](docs/RESEARCH-RADAR.md) · [Machine-readable snapshot](data/research-radar.json)
 
