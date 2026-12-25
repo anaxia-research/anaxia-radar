@@ -12,11 +12,11 @@ It runs on Python 3.10 or later with **no runtime dependencies**. The checked-in
 
 <!-- ANAXIA:RADAR:START -->
 
-**Public metadata capture · 2026\-12\-24T23:45:11\+00:00**
+**Public metadata capture · 2026\-12\-25T06:55:02\+00:00**
 
 | Repositories | Papers | Community questions | Blog posts | Review candidates | Sources refreshed |
 | ---: | ---: | ---: | ---: | ---: | ---: |
-| 549 | 102 | 80 | 16 | 7 | 10 |
+| 549 | 108 | 80 | 16 | 10 | 10 |
 
 Configured, bounded sources; candidate language and community answer flags do not establish that a conjecture is open or solved.
 
@@ -24,9 +24,9 @@ Coverage: 0 source(s) stale/unavailable; 9 source(s) reached a limit or reported
 
 **Latest review candidates**
 
-- [Tight examples for the Szemerédi\-\-Trotter theorem](https://arxiv.org/abs/2612.39750v1) — reported open candidate; review required.
-- [A combinatorial characterization of Cohen\-Macaulay binomial edge ideals](https://arxiv.org/abs/2612.39710v1) — reported open candidate; review required.
-- [Smooth Mixing Pseudo\-Rotations of the Disc](https://arxiv.org/abs/2612.39671v1) — reported open candidate; review required.
+- [Boxicity and Threshold Dimension of Compressed Zero Divisor Graphs](https://arxiv.org/abs/2608.27381v2) — reported open candidate; review required.
+- [Diameter Bounds and Finiteness of Graphs from Local Intersection Data](https://arxiv.org/abs/2610.36620v3) — reported open candidate; review required.
+- [An explicit metric on $\\mathbb\{R\}^3$ with positive Ricci curvature and non\-proper Busemann functions](https://arxiv.org/abs/2612.41208v1) — reported open candidate; review required.
 
 [Full research radar](docs/RESEARCH-RADAR.md) · [Machine-readable snapshot](data/research-radar.json)
 
