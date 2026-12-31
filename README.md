@@ -12,11 +12,11 @@ It runs on Python 3.10 or later with **no runtime dependencies**. The checked-in
 
 <!-- ANAXIA:RADAR:START -->
 
-**Public metadata capture · 2026\-12\-30T23:58:50\+00:00**
+**Public metadata capture · 2026\-12\-31T07:16:10\+00:00**
 
 | Repositories | Papers | Community questions | Blog posts | Review candidates | Sources refreshed |
 | ---: | ---: | ---: | ---: | ---: | ---: |
-| 553 | 108 | 80 | 16 | 5 | 10 |
+| 548 | 104 | 80 | 16 | 6 | 10 |
 
 Configured, bounded sources; candidate language and community answer flags do not establish that a conjecture is open or solved.
 
@@ -24,9 +24,9 @@ Coverage: 0 source(s) stale/unavailable; 9 source(s) reached a limit or reported
 
 **Latest review candidates**
 
-- [Binary Rank of Tournaments and Biclique Partitions of Split Graphs](https://arxiv.org/abs/2604.05491v2) — reported open candidate; review required.
-- [Comparison Theorems for the Profile Curve Equation of Rotationally Symmetric Self\-Shrinkers](https://arxiv.org/abs/2606.20276v3) — reported open candidate; review required.
-- [Weighted odd\-cycle transversals and fractional colorings of planar graphs](https://arxiv.org/abs/2610.30719v2) — reported open candidate; review required.
+- [A Proof of Stanley's \\\(P\\\)\-Partition Conjecture](https://arxiv.org/abs/2612.49002v1) — reported open candidate; review required.
+- [Diameters of random plane maps](https://arxiv.org/abs/2612.48978v1) — reported open candidate; review required.
+- [Infinitely many counterexamples to Dujella's conjecture on integral points on the elliptic curve attached to a Diophantine triple](https://arxiv.org/abs/2608.22635v3) — reported open candidate; review required.
 
 [Full research radar](docs/RESEARCH-RADAR.md) · [Machine-readable snapshot](data/research-radar.json)
 
