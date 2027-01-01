@@ -12,11 +12,11 @@ It runs on Python 3.10 or later with **no runtime dependencies**. The checked-in
 
 <!-- ANAXIA:RADAR:START -->
 
-**Public metadata capture · 2027\-01\-01T03:11:28\+00:00**
+**Public metadata capture · 2027\-01\-01T11:47:47\+00:00**
 
 | Repositories | Papers | Community questions | Blog posts | Review candidates | Sources refreshed |
 | ---: | ---: | ---: | ---: | ---: | ---: |
-| 547 | 114 | 80 | 16 | 11 | 10 |
+| 546 | 108 | 80 | 16 | 8 | 10 |
 
 Configured, bounded sources; candidate language and community answer flags do not establish that a conjecture is open or solved.
 
@@ -24,9 +24,9 @@ Coverage: 0 source(s) stale/unavailable; 9 source(s) reached a limit or reported
 
 **Latest review candidates**
 
-- [Wilde's conjecture and applications](https://arxiv.org/abs/2612.50201v1) — reported open candidate; review required.
-- [Varshamov\-\-Tenengolts Codes Are Optimal up to an Exponentially Small Factor](https://arxiv.org/abs/2612.50189v1) — reported open candidate; review required.
-- [Disproof of Sun's Disjoint Cosets Conjecture and Eight Further Machine\-Verified Results on the Kourovka Notebook](https://arxiv.org/abs/2612.50106v1) — reported open candidate; review required.
+- [A counterexample to the Heppes\-Lenz conjecture on coverings of the plane](https://arxiv.org/abs/2612.51190v1) — reported open candidate; review required.
+- [Unknotting by 4\-moves](https://arxiv.org/abs/2612.51185v1) — reported open candidate; review required.
+- [An Outrageous Bijective Proof of the q,t\-Symmetry Property of Macdonald Polynomials](https://arxiv.org/abs/2612.15693v2) — reported open candidate; review required.
 
 [Full research radar](docs/RESEARCH-RADAR.md) · [Machine-readable snapshot](data/research-radar.json)
 
